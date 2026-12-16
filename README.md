@@ -5,8 +5,8 @@ Subject: Advance Programming | Language: Python
 
 Group members:
 - Zonain bin Shahid — BS Artificial Intelligence, MTN-25-16170
-- Naveen Zahra — BSCS, MTN-16220
-- Armeen Abdullah — program and roll no. not given (shown as TBD)
+- Naveen Zahra — BSCS, MTN-25-16220
+- Armeen Abdullah — MTN-25-16212
 
 ## Run it in VS Code (laptop steps)
 
