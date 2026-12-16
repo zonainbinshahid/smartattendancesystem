@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+photos/
+dataset/
+trainer.yml
+*.keystore

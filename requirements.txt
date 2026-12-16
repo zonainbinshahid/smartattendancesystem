@@ -1,0 +1,8 @@
+# opencv-contrib-python (not plain opencv-python) is required because
+# cv2.face / LBPHFaceRecognizer ships only in the contrib build.
+# The <5 pin must stay: OpenCV 5 removed cv2.CascadeClassifier,
+# which face_engine.py uses for Haar face detection, so an unpinned
+# install would break the camera on first run.
+opencv-contrib-python<5
+numpy
+Pillow

@@ -1,0 +1,88 @@
+NCBA SMART ATTENDANCE SYSTEM - POORI GUIDANCE
+Advance Programming (Python) - Semester 4
+Group: Zonain bin Shahid (MTN-25-16170), Naveen Zahra (MTN-25-16220), Armeen Abdullah (MTN-25-16212)
+Submitted to: Ms. Somia Razzaq
+
+============================================================
+1. LAPTOP PAR PYTHON APP CHALANA
+============================================================
+1. ZIP extract karo, Python-Code folder VS Code mein kholo
+2. Terminal mein:  pip install -r requirements.txt
+3. Terminal mein:  python main.py
+4. Login: teacher@ncbae.edu.pk ya admin@ncbae.edu.pk, password 1234
+Database (attendance.db) pehli dafa khud ban jata hai, saari classes
+aur timetable khud seed ho jata hai. Kuch alag se install nahi karna.
+
+============================================================
+2. CLASSES KAHAN HAIN, KAISE BANTI HAIN
+============================================================
+- Poora university timetable database mein hai: 175 classes,
+  242 timetable entries, 34 teachers, 21 programs (BS + ADP + BBA structure)
+- Classes department -> program -> semester -> subject ke hisaab se
+  bani hain. Har class ka din, time, teacher aur room timetable se aya hai
+- Tumhari class: CS Department -> Semester 4 -> Advance Programming,
+  Friday 09:00, Ms. Somia Razzaq, 14 students enrolled
+- Nayi class banana: Admin login -> Classes & Timetable tab ->
+  Add Class (department, semester, program, subject, teacher, din, time)
+- Students add karna: Register Student tab, ya CSV import
+  (students_template.csv) se ek saath bohat saare
+- MPhil / PhD / MA levels structure mein hain lekin khaali hain,
+  kyun ke timetable PDF mein sirf BS + ADP tha. University baad mein
+  CSV import se bhar sakti hai. Koi data invent nahi kiya gaya.
+
+============================================================
+3. ATTENDANCE KAISE LAGTI HAI
+============================================================
+- Camera: Take Attendance tab -> class select -> Start Camera ->
+  chehra frame mein rakho -> Capture & Mark, Present/Late time ke saath
+- Face recognition: student ki photos photos/<student_id>/ folder mein
+  rakho (3-5 saaf photos), Train Faces dabao, phir camera pehchan kar
+  khud Present lagata hai
+- QR: teacher class session ka QR banata hai, student scan ya code
+  likh kar khud Present lagata hai
+- Manual: naam select karke bhi mark ho sakta hai
+- Late rule: class time ke 10 minute baad Late. Percentage =
+  (Present + Late) / Total. 75% se neeche warning list mein ata hai
+- Leave: student leave request bhejta hai, teacher approve kare to
+  wo din Absent nahi gina jata
+- Har mark Audit Log mein save hota hai: kis ne, kab, kis method se
+
+============================================================
+4. FRIDAY KO REPRESENT KARNA (DEMO FLOW)
+============================================================
+1. Laptop par python main.py chalao, Teacher login karo
+2. Dashboard dikhao: aaj ke Present/Late/Absent, Analytics charts
+3. Classes & Timetable: Semester 4 Advance Programming kholo,
+   14 students dikhao
+4. Take Attendance: camera kholo, apna chehra dikha kar
+   Capture & Mark se Present lagao (photo proof ke saath)
+5. Reports: percentage bars, 75% se neeche wali list, CSV export
+6. Share report: WhatsApp/Email ready report dikhao
+7. Web app link mobile par khol kar dikhao, APK bhi dikhao
+8. Database: 13 tables, schema.sql file dikhao
+
+Agar camera ya internet masla kare: QR aur Manual attendance
+backup hai, dono baghair camera ke chalte hain.
+
+============================================================
+5. HOSTING PAR LIVE KARNA (INFINITYFREE) - KAL KE STEPS
+============================================================
+1. infinityfree.com par login, naya subdomain banao
+   (maslan: ncba-attendance.infinityfreeapp.com)
+2. File Manager -> htdocs folder kholo
+3. Hosting ZIP ki files upload karo: index.html, api.php, data folder
+   (ZIP pehle computer par extract karna, phir files upload karna)
+4. Site kholo, login karo, students dobara save karo -
+   ab sab database mein mehfooz rahega, refresh par gayab nahi hoga
+5. Database khud ban jata hai. MySQL use karna ho to hosting panel
+   se database bana kar config.php mein details likhni hain
+   (steps README-HOSTING mein hain)
+
+============================================================
+6. FILES KI LIST
+============================================================
+Python-Code/  - poora Python code + attendance.db + README
+                + CODE_EXPLAINED + schema.sql + ye guidance
+Hosting/      - index.html + api.php + data/ + README-HOSTING
+APK           - signed Android app (purani app pehle uninstall)
+Presentation  - final presentation testing ke baad, real images ke saath
